@@ -451,8 +451,13 @@ do
 
   -- ... and there is more!
   --  Check out: https://github.com/nvim-mini/mini.nvim
+end
 
-  -- vim.pack
+-- ============================================================
+-- SECTION 4.5: COLOR PREVIEW
+-- nvim-colorizer, highlights color codes in the buffer
+-- ============================================================
+do
   vim.pack.add({
     "https://github.com/catgoose/nvim-colorizer.lua"
   })
@@ -1060,6 +1065,17 @@ do
       end
     end,
   })
+end
+
+-- ============================================================
+-- SECTION 9.5: MARKDOWN RENDERING
+-- render-markdown.nvim, renders markdown in the buffer (requires treesitter)
+-- ============================================================
+do
+  vim.pack.add { gh 'MeanderingProgrammer/render-markdown.nvim' }
+  require('render-markdown').setup {
+    file_types = { 'markdown' },
+  }
 end
 
 -- ============================================================
