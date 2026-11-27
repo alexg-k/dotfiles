@@ -214,6 +214,10 @@ do
     },
   }
   vim.keymap.set('n', '<leader>q', vim.diagnostic.setloclist, { desc = 'Open diagnostic [Q]uickfix list' })
+  vim.keymap.set('n', '<leader>bm', '<cmd>make<CR>', { desc = '[B]uild [M]ake' })
+  vim.keymap.set('n', '<leader>bx', '<cmd>make clean<CR>', { desc = '[B]uild make clean' })
+  vim.keymap.set('n', '<leader>bc', '<cmd>!cmake --fresh -S . -B build<CR>', { desc = '[B]uild CMake configure' })
+  vim.keymap.set('n', '<leader>bb', '<cmd>!cmake --build build<CR>', { desc = '[B]uild CMake build' })
 
   -- Exit terminal mode in the builtin terminal with a shortcut that is a bit easier
   -- for people to discover. Otherwise, you normally need to press <C-\><C-n>, which
@@ -375,6 +379,7 @@ do
     spec = {
       { '<leader>s', group = '[S]earch', mode = { 'n', 'v' } },
       { '<leader>t', group = '[T]oggle' },
+      { '<leader>b', group = '[B]uild' },
       { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } }, -- Enable gitsigns recommended keymaps first
       { 'gr', group = 'LSP Actions', mode = { 'n' } },
     },
