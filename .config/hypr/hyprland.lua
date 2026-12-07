@@ -17,9 +17,17 @@ local colors = require('themes.catppuccin-mocha')
 
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 hl.monitor({
+    output   = "eDP-1",
+    mode     = "2560x1600@165.00",
+    position = "auto-center-right",
+    scale    = 1.0,
+    vrr      = 1,
+})
+
+hl.monitor({
     output   = "",
     mode     = "preferred",
-    position = "auto",
+    position = "auto-center-left",
     scale    = 1.0,
 })
 
